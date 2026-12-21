@@ -1,3 +1,9 @@
+## [1.5.1](https://github.com/totto357/mini-games-patches/compare/v1.5.0...v1.5.1) (2026-12-21)
+
+### 🐛 Bug Fixes
+
+* **linkex:** also block AdManager interstitial, interstitial show, and AdMob native ad loads ([22456f5](https://github.com/totto357/mini-games-patches/commit/22456f521bf930ea878611d39f513538b0bf51df))
+
 ## [1.5.0](https://github.com/totto357/mini-games-patches/compare/v1.4.2...v1.5.0) (2026-12-21)
 
 ### ✨ New Features
