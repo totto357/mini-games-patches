@@ -1,3 +1,9 @@
+## [1.6.0](https://github.com/totto357/mini-games-patches/compare/v1.5.1...v1.6.0) (2026-12-22)
+
+### ✨ New Features
+
+* **linkex:** add instant rewarded ads patch (grant AdMob reward and auto-close) ([3ef2629](https://github.com/totto357/mini-games-patches/commit/3ef2629b898f666a267d9be32f482195167b14b5))
+
 ## [1.5.1](https://github.com/totto357/mini-games-patches/compare/v1.5.0...v1.5.1) (2026-12-21)
 
 ### 🐛 Bug Fixes
